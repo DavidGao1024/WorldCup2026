@@ -1,16 +1,16 @@
 {
-  "updateTime": "2026-11-28T03:35:38.403Z",
+  "updateTime": "2026-11-29T03:32:29.090Z",
   "summary": {
-    "days": 78,
-    "tickets": 65,
-    "legsHit": 75,
-    "legsTotal": 117,
-    "legHitRate": 0.641,
+    "days": 79,
+    "tickets": 66,
+    "legsHit": 76,
+    "legsTotal": 120,
+    "legHitRate": 0.633,
     "ticketsHit": 30,
-    "ticketHitRate": 0.462,
-    "staked": 228,
+    "ticketHitRate": 0.455,
+    "staked": 236,
     "returned": 237.56000000000006,
-    "roi": 0.0419,
+    "roi": 0.0066,
     "curWinStreak": 0
   },
   "days": [
@@ -2967,13 +2967,13 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.43,
-              "score": null,
-              "result": "pending"
+              "score": "0:1",
+              "result": "miss"
             }
           ],
           "date": "2026-11-28",
-          "result": "pending",
-          "payout": null,
+          "result": "miss",
+          "payout": 0,
           "void": false,
           "id": "20261128-T1"
         },
@@ -2994,8 +2994,8 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.38,
-              "score": null,
-              "result": "pending"
+              "score": "3:0",
+              "result": "hit"
             },
             {
               "matchId": 2043104,
@@ -3008,13 +3008,13 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.56,
-              "score": null,
-              "result": "pending"
+              "score": "2:2",
+              "result": "miss"
             }
           ],
           "date": "2026-11-28",
-          "result": "pending",
-          "payout": null,
+          "result": "miss",
+          "payout": 0,
           "void": false,
           "id": "20261128-T2"
         }
@@ -3065,6 +3065,54 @@
           "payout": null,
           "void": false,
           "id": "20261130-T1"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T03:32:28.776Z",
+      "rest": false,
+      "tickets": [
+        {
+          "kind": "parlay2",
+          "rule": "两场赔率都在黄金区间中段·配成一票",
+          "stake": 4,
+          "combinedOdds": 2.42,
+          "legs": [
+            {
+              "matchId": 2043135,
+              "matchNumStr": "周一003",
+              "league": "意甲",
+              "match": "卡利亚里 vs AC米兰",
+              "kickoff": "2026-12-01 03:45",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "a",
+              "pickLabel": "客胜",
+              "odds": 1.51,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043116,
+              "matchNumStr": "周日007",
+              "league": "英超",
+              "match": "埃弗顿 vs 利物浦",
+              "kickoff": "2026-11-29 20:00",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "a",
+              "pickLabel": "客胜",
+              "odds": 1.6,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-01",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261201-T1"
         }
       ]
     }
