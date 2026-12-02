@@ -1,7 +1,7 @@
 {
-  "updateTime": "2026-12-01T03:35:33.158Z",
+  "updateTime": "2026-12-02T05:34:46.633Z",
   "summary": {
-    "days": 80,
+    "days": 81,
     "tickets": 67,
     "legsHit": 77,
     "legsTotal": 124,
@@ -3163,6 +3163,12 @@
           "id": "20261203-T1"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T05:34:44.932Z",
+      "rest": true,
+      "tickets": []
     }
   ]
 }
