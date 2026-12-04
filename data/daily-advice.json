@@ -1,13 +1,13 @@
 {
-  "updateTime": "2026-12-03T03:34:24.356Z",
+  "updateTime": "2026-12-04T03:33:50.723Z",
   "summary": {
-    "days": 82,
-    "tickets": 67,
+    "days": 83,
+    "tickets": 68,
     "legsHit": 79,
     "legsTotal": 126,
     "legHitRate": 0.627,
     "ticketsHit": 31,
-    "ticketHitRate": 0.463,
+    "ticketHitRate": 0.456,
     "staked": 248,
     "returned": 245.56000000000006,
     "roi": -0.0098,
@@ -3175,6 +3175,54 @@
       "generatedAt": "2026-12-03T03:34:23.412Z",
       "rest": true,
       "tickets": []
+    },
+    {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T03:33:50.527Z",
+      "rest": false,
+      "tickets": [
+        {
+          "kind": "parlay2",
+          "rule": "两场赔率都在黄金区间中段·配成一票",
+          "stake": 4,
+          "combinedOdds": 1.99,
+          "legs": [
+            {
+              "matchId": 2043239,
+              "matchNumStr": "周五007",
+              "league": "意甲",
+              "match": "博洛尼亚 vs 罗马",
+              "kickoff": "2026-12-05 03:45",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "a",
+              "pickLabel": "客胜",
+              "odds": 1.44,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043255,
+              "matchNumStr": "周六008",
+              "league": "德甲",
+              "match": "莱比锡红牛 vs 美因茨",
+              "kickoff": "2026-12-05 22:30",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.38,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-05",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261205-T1"
+        }
+      ]
     }
   ]
 }
