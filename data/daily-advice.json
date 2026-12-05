@@ -1,13 +1,13 @@
 {
-  "updateTime": "2026-12-04T03:33:50.723Z",
+  "updateTime": "2026-12-05T03:36:42.466Z",
   "summary": {
-    "days": 83,
-    "tickets": 68,
+    "days": 84,
+    "tickets": 70,
     "legsHit": 79,
-    "legsTotal": 126,
-    "legHitRate": 0.627,
+    "legsTotal": 127,
+    "legHitRate": 0.622,
     "ticketsHit": 31,
-    "ticketHitRate": 0.456,
+    "ticketHitRate": 0.443,
     "staked": 248,
     "returned": 245.56000000000006,
     "roi": -0.0098,
@@ -3198,8 +3198,8 @@
               "pick": "a",
               "pickLabel": "客胜",
               "odds": 1.44,
-              "score": null,
-              "result": "pending"
+              "score": "1:0",
+              "result": "miss"
             },
             {
               "matchId": 2043255,
@@ -3221,6 +3221,95 @@
           "payout": null,
           "void": false,
           "id": "20261205-T1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T03:36:41.321Z",
+      "rest": false,
+      "tickets": [
+        {
+          "kind": "parlay2",
+          "rule": "两场赔率都在黄金区间中段·配成一票",
+          "stake": 4,
+          "combinedOdds": 2.15,
+          "legs": [
+            {
+              "matchId": 2043284,
+              "matchNumStr": "周日014",
+              "league": "德甲",
+              "match": "沙尔克04 vs 多特蒙德",
+              "kickoff": "2026-12-06 22:30",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "a",
+              "pickLabel": "客胜",
+              "odds": 1.48,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043292,
+              "matchNumStr": "周日022",
+              "league": "西甲",
+              "match": "马德里竞技 vs 皇家贝蒂斯",
+              "kickoff": "2026-12-07 04:00",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.45,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-06",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261206-T1"
+        },
+        {
+          "kind": "parlay2",
+          "rule": "两场赔率都在黄金区间中段·配成一票",
+          "stake": 4,
+          "combinedOdds": 2.1,
+          "legs": [
+            {
+              "matchId": 2043262,
+              "matchNumStr": "周六015",
+              "league": "英超",
+              "match": "阿斯顿维拉 vs 水晶宫",
+              "kickoff": "2026-12-05 23:00",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.52,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043260,
+              "matchNumStr": "周六013",
+              "league": "英超",
+              "match": "曼彻斯特联 vs 考文垂",
+              "kickoff": "2026-12-05 23:00",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.38,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-05",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261205-T2"
         }
       ]
     }
