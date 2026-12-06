@@ -1,17 +1,17 @@
 {
-  "updateTime": "2026-12-05T03:36:42.466Z",
+  "updateTime": "2026-12-06T03:34:11.422Z",
   "summary": {
-    "days": 84,
+    "days": 85,
     "tickets": 70,
-    "legsHit": 79,
-    "legsTotal": 127,
-    "legHitRate": 0.622,
+    "legsHit": 80,
+    "legsTotal": 130,
+    "legHitRate": 0.615,
     "ticketsHit": 31,
     "ticketHitRate": 0.443,
-    "staked": 248,
+    "staked": 256,
     "returned": 245.56000000000006,
-    "roi": -0.0098,
-    "curWinStreak": 1
+    "roi": -0.0408,
+    "curWinStreak": 0
   },
   "days": [
     {
@@ -3212,13 +3212,13 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.38,
-              "score": null,
-              "result": "pending"
+              "score": "1:3",
+              "result": "miss"
             }
           ],
           "date": "2026-12-05",
-          "result": "pending",
-          "payout": null,
+          "result": "miss",
+          "payout": 0,
           "void": false,
           "id": "20261205-T1"
         }
@@ -3287,8 +3287,8 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.52,
-              "score": null,
-              "result": "pending"
+              "score": "3:3",
+              "result": "miss"
             },
             {
               "matchId": 2043260,
@@ -3301,17 +3301,23 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.38,
-              "score": null,
-              "result": "pending"
+              "score": "3:1",
+              "result": "hit"
             }
           ],
           "date": "2026-12-05",
-          "result": "pending",
-          "payout": null,
+          "result": "miss",
+          "payout": 0,
           "void": false,
           "id": "20261205-T2"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T03:34:11.194Z",
+      "rest": true,
+      "tickets": []
     }
   ]
 }
