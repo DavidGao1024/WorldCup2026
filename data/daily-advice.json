@@ -1,16 +1,16 @@
 {
-  "updateTime": "2026-12-06T03:34:11.422Z",
+  "updateTime": "2026-12-07T03:32:59.079Z",
   "summary": {
-    "days": 85,
+    "days": 86,
     "tickets": 70,
-    "legsHit": 80,
-    "legsTotal": 130,
-    "legHitRate": 0.615,
+    "legsHit": 81,
+    "legsTotal": 132,
+    "legHitRate": 0.614,
     "ticketsHit": 31,
     "ticketHitRate": 0.443,
-    "staked": 256,
+    "staked": 260,
     "returned": 245.56000000000006,
-    "roi": -0.0408,
+    "roi": -0.0555,
     "curWinStreak": 0
   },
   "days": [
@@ -3246,8 +3246,8 @@
               "pick": "a",
               "pickLabel": "客胜",
               "odds": 1.48,
-              "score": null,
-              "result": "pending"
+              "score": "0:1",
+              "result": "hit"
             },
             {
               "matchId": 2043292,
@@ -3260,13 +3260,13 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.45,
-              "score": null,
-              "result": "pending"
+              "score": "5:6",
+              "result": "miss"
             }
           ],
           "date": "2026-12-06",
-          "result": "pending",
-          "payout": null,
+          "result": "miss",
+          "payout": 0,
           "void": false,
           "id": "20261206-T1"
         },
@@ -3316,6 +3316,12 @@
     {
       "date": "2026-12-06",
       "generatedAt": "2026-12-06T03:34:11.194Z",
+      "rest": true,
+      "tickets": []
+    },
+    {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T03:32:58.865Z",
       "rest": true,
       "tickets": []
     }
