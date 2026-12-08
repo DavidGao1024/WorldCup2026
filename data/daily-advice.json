@@ -1,13 +1,13 @@
 {
-  "updateTime": "2026-12-07T03:32:59.079Z",
+  "updateTime": "2026-12-08T05:33:28.872Z",
   "summary": {
-    "days": 86,
-    "tickets": 70,
+    "days": 87,
+    "tickets": 72,
     "legsHit": 81,
     "legsTotal": 132,
     "legHitRate": 0.614,
     "ticketsHit": 31,
-    "ticketHitRate": 0.443,
+    "ticketHitRate": 0.431,
     "staked": 260,
     "returned": 245.56000000000006,
     "roi": -0.0555,
@@ -3324,6 +3324,95 @@
       "generatedAt": "2026-12-07T03:32:58.865Z",
       "rest": true,
       "tickets": []
+    },
+    {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T05:33:28.710Z",
+      "rest": false,
+      "tickets": [
+        {
+          "kind": "parlay2",
+          "rule": "两场赔率都在黄金区间中段·配成一票",
+          "stake": 4,
+          "combinedOdds": 2.15,
+          "legs": [
+            {
+              "matchId": 2043335,
+              "matchNumStr": "周二004",
+              "league": "欧冠",
+              "match": "罗马 vs 里斯本竞技",
+              "kickoff": "2026-12-09 04:00",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.35,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043339,
+              "matchNumStr": "周二008",
+              "league": "欧冠",
+              "match": "阿斯顿维拉 vs 巴黎圣日尔曼",
+              "kickoff": "2026-12-09 04:00",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "a",
+              "pickLabel": "客胜",
+              "odds": 1.59,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-09",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261209-T1"
+        },
+        {
+          "kind": "bonus",
+          "rule": "此场只开让球玩法·赔率1.6~2.6之间·需净胜3球以上",
+          "stake": 2,
+          "combinedOdds": 3.48,
+          "legs": [
+            {
+              "matchId": 2043336,
+              "matchNumStr": "周二005",
+              "league": "欧冠",
+              "match": "拜仁慕尼黑 vs 布拉格斯拉维亚",
+              "kickoff": "2026-12-09 04:00",
+              "pool": "HHAD",
+              "goalLine": "-2",
+              "pick": "h",
+              "pickLabel": "主胜(让-2)",
+              "odds": 1.88,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043332,
+              "matchNumStr": "周二001",
+              "league": "欧冠",
+              "match": "比利亚雷亚尔 vs 萨巴赫",
+              "kickoff": "2026-12-09 01:45",
+              "pool": "HHAD",
+              "goalLine": "-2",
+              "pick": "h",
+              "pickLabel": "主胜(让-2)",
+              "odds": 1.85,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-09",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261209-T2"
+        }
+      ]
     }
   ]
 }
