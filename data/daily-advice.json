@@ -1,16 +1,16 @@
 {
-  "updateTime": "2026-12-10T05:35:50.438Z",
+  "updateTime": "2026-12-11T03:32:54.118Z",
   "summary": {
-    "days": 89,
-    "tickets": 73,
-    "legsHit": 81,
-    "legsTotal": 136,
-    "legHitRate": 0.596,
+    "days": 90,
+    "tickets": 74,
+    "legsHit": 82,
+    "legsTotal": 138,
+    "legHitRate": 0.594,
     "ticketsHit": 31,
-    "ticketHitRate": 0.425,
-    "staked": 266,
+    "ticketHitRate": 0.419,
+    "staked": 270,
     "returned": 245.56000000000006,
-    "roi": -0.0768,
+    "roi": -0.0905,
     "curWinStreak": 0
   },
   "days": [
@@ -3436,8 +3436,8 @@
               "pick": "a",
               "pickLabel": "客胜",
               "odds": 1.48,
-              "score": null,
-              "result": "pending"
+              "score": "2:2",
+              "result": "miss"
             },
             {
               "matchId": 2043356,
@@ -3450,13 +3450,13 @@
               "pick": "h",
               "pickLabel": "主胜",
               "odds": 1.56,
-              "score": null,
-              "result": "pending"
+              "score": "3:0",
+              "result": "hit"
             }
           ],
           "date": "2026-12-11",
-          "result": "pending",
-          "payout": null,
+          "result": "miss",
+          "payout": 0,
           "void": false,
           "id": "20261211-T1"
         }
@@ -3467,6 +3467,54 @@
       "generatedAt": "2026-12-10T05:35:50.214Z",
       "rest": true,
       "tickets": []
+    },
+    {
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T03:32:53.960Z",
+      "rest": false,
+      "tickets": [
+        {
+          "kind": "parlay2",
+          "rule": "两场赔率都在黄金区间中段·配成一票",
+          "stake": 4,
+          "combinedOdds": 2.06,
+          "legs": [
+            {
+              "matchId": 2043417,
+              "matchNumStr": "周六015",
+              "league": "英超",
+              "match": "曼彻斯特城 vs 切尔西",
+              "kickoff": "2026-12-13 01:30",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.44,
+              "score": null,
+              "result": "pending"
+            },
+            {
+              "matchId": 2043420,
+              "matchNumStr": "周六018",
+              "league": "意甲",
+              "match": "科莫 vs 博洛尼亚",
+              "kickoff": "2026-12-13 03:45",
+              "pool": "HAD",
+              "goalLine": null,
+              "pick": "h",
+              "pickLabel": "主胜",
+              "odds": 1.43,
+              "score": null,
+              "result": "pending"
+            }
+          ],
+          "date": "2026-12-13",
+          "result": "pending",
+          "payout": null,
+          "void": false,
+          "id": "20261213-T1"
+        }
+      ]
     }
   ]
 }
